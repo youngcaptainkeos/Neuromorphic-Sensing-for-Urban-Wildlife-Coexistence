@@ -1,0 +1,76 @@
+body {
+    background: #121212;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    margin-top: 80px;
+}
+
+h1 {
+    font-size: 2.2rem;
+}
+
+p {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.upload-area {
+    border: 2px dashed #444;
+    border-radius: 15px;
+    padding: 40px;
+    width: 350px;
+    margin: 0 auto;
+    transition: 0.3s;
+}
+
+.upload-area:hover {
+    border-color: #4CAF50;
+}
+
+#uploadButton, #predictButton {
+    background: #4CAF50;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#predictButton[disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#preview {
+    margin-top: 20px;
+    border-radius: 12px;
+    width: 250px;
+}
+
+.loader {
+    border: 6px solid #333;
+    border-top: 6px solid #4CAF50;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    margin: 20px auto;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.result {
+    margin-top: 25px;
+    font-size: 1.4rem;
+    font-weight: bold;
+}

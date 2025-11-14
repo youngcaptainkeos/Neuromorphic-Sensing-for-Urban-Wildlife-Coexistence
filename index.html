@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Endangered Animal Classifier</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🐾 Endangered Animal Classifier</h1>
+    <p>Upload an animal photo to check if it’s endangered.</p>
+
+    <div class="upload-area" id="uploadArea">
+      <input type="file" id="fileInput" accept="image/*" hidden>
+      <button id="uploadButton">📸 Select Image</button>
+      <img id="preview" src="#" alt="Image Preview" hidden>
+    </div>
+
+    <button id="predictButton" disabled>🔍 Classify</button>
+
+    <div id="loader" class="loader" hidden></div>
+    <div id="result" class="result"></div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
